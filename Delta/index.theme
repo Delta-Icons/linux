@@ -20,10 +20,10 @@ PanelSizes=16,22,24,32,48,64
 DialogDefault=48
 DialogSizes=16,22,24,32,48,64
 
-Directories=scalable/apps,scalable/apps/browsers,scalable/games,scalable/devices,scalable/mimetypes,scalable/folders,scalable/system,scalable/web,16/devices,16/places,16/panel,scalable/places,aliases/apps,aliases/devices,aliases/games,aliases/mimetypes,aliases/web
+Directories=16/devices,16/places,16/panel,scalable/apps,scalable/apps/adobe,scalable/apps/browsers,scalable/calendar,scalable/devices,scalable/games,scalable/games/emulators,scalable/games/valve,scalable/mimetypes,scalable/places,scalable/system,scalable/web,aliases/apps,aliases/devices,aliases/games,aliases/mimetypes,aliases/places,aliases/web
 
-[scalable/apps]
-Context=Applications
+[scalable/apps/adobe]
+Context=Adobe
 Size=192
 MinSize=1
 MaxSize=512
@@ -36,19 +36,19 @@ MinSize=1
 MaxSize=512
 Type=Scalable
 
-[scalable/games]
-Context=Games
+[scalable/apps]
+Context=Applications
 Size=192
 MinSize=1
 MaxSize=512
 Type=Scalable
 
-[16/devices]
-Context=Devices
-Size=16
-MinSize=8
-MaxSize=16
-Type=Fixed
+[scalable/calendar]
+Context=Calendar
+Size=192
+MinSize=1
+MaxSize=512
+Type=Scalable
 
 [scalable/devices]
 Context=Devices
@@ -57,22 +57,29 @@ MinSize=1
 MaxSize=512
 Type=Scalable
 
+[scalable/games/emulators]
+Context=Emulators
+Size=192
+MinSize=1
+MaxSize=512
+Type=Scalable
+
+[scalable/games/valve]
+Context=Valve
+Size=192
+MinSize=1
+MaxSize=512
+Type=Scalable
+
+[scalable/games]
+Context=Games
+Size=192
+MinSize=1
+MaxSize=512
+Type=Scalable
+
 [scalable/mimetypes]
 Context=MimeTypes
-Size=512
-MinSize=1
-MaxSize=512
-Type=Scalable
-
-[scalable/folders]
-Context=folders
-Size=512
-MinSize=1
-MaxSize=512
-Type=Scalable
-
-[scalable/web]
-Context=web
 Size=512
 MinSize=1
 MaxSize=512
@@ -85,19 +92,19 @@ MinSize=1
 MaxSize=512
 Type=Scalable
 
-[16/places]
-Context=Folders
-Size=16
-MinSize=8
-MaxSize=16
-Type=Fixed
+[scalable/system]
+Context=System
+Size=512
+MinSize=1
+MaxSize=512
+Type=Scalable
 
-[16/panel]
-Context=Panel
-Size=16
-MinSize=8
-MaxSize=16
-Type=Fixed
+[scalable/web]
+Context=web
+Size=512
+MinSize=1
+MaxSize=512
+Type=Scalable
 
 [aliases/apps]
 Context=Applications
@@ -120,6 +127,13 @@ MinSize=1
 MaxSize=512
 Type=Scalable
 
+[aliases/places]
+Context=Places
+Size=512
+MinSize=1
+MaxSize=512
+Type=Scalable
+
 [aliases/mimetypes]
 Context=MimeTypes
 Size=512
@@ -133,3 +147,24 @@ Size=512
 MinSize=1
 MaxSize=512
 Type=Scalable
+
+[16/places]
+Context=Folders
+Size=16
+MinSize=8
+MaxSize=16
+Type=Fixed
+
+[16/panel]
+Context=Panel
+Size=16
+MinSize=8
+MaxSize=16
+Type=Fixed
+
+[16/devices]
+Context=Devices
+Size=16
+MinSize=8
+MaxSize=16
+Type=Fixed
